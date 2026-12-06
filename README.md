@@ -1,2 +1,2 @@
 # Reprenncre
-Music player for Desktop and Android build with KMP and JetPack Compose Multiplatform.
+Music player for Desktop and Android build with flutter.
