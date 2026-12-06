@@ -1,22 +1,27 @@
 import 'package:material_ui/material_ui.dart';
+import '../../../scann_dir/model/scann_dir.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
 
   @override
-  State<HomePage> createState()=> _HomePageState();
+  State<HomePage> createState() => _HomePageState();
 }
 
 class _HomePageState extends State<HomePage> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(body: SizedBox.expand(
-      child: Container(
-        color: Colors.blue,
-        child: Center(
-          child: const Text('Hello :D')
-        )
-      )
-    ));
+    return Scaffold(
+      extendBodyBehindAppBar: true,
+      extendBody: true,
+      body: Column(
+        spacing: 12.0,
+        mainAxisAlignment: MainAxisAlignment.center,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          ElevatedButton(onPressed: pickFolder, child: const Text('Add Music')),
+        ],
+      ),
+    );
   }
 }

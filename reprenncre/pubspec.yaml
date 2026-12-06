@@ -35,7 +35,7 @@ dependencies:
   audio_metadata_reader: ^1.8.1
 
   # File management
-  file_picker: ^13.3.3
+  dir_picker: ^0.8.1
   path_provider: ^2.1.5
 
   # Preferences
@@ -44,7 +44,6 @@ dependencies:
   # Utilities
   uuid: ^4.6.0
   material_ui: ^1.12.0
-  dir_picker: ^0.8.1
 
 dev_dependencies:
   flutter_test:
