@@ -1,0 +1,65 @@
+name: reprenncre
+description: Open source cross-platform local music player.
+publish_to: 'none'
+
+version: 0.01.01
+
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^3.5.0
+
+  # Navigation
+  go_router: ^18.1.4
+
+  # Audio engine
+  just_audio: ^0.10.6
+  just_audio_media_kit: ^2.1.0
+
+  # Desktop audio libraries
+  media_kit_libs_linux: ^1.2.1
+  media_kit_libs_windows_audio: ^1.0.9
+
+  # Android background audio
+  audio_service: ^0.18.19
+
+  # Database
+  drift: ^2.35.4
+
+  # Metadata
+  audio_metadata_reader: ^1.8.1
+
+  # File management
+  file_picker: ^13.3.3
+  path_provider: ^2.1.5
+
+  # Preferences
+  shared_preferences: ^2.5.6
+
+  # Utilities
+  uuid: ^4.6.0
+  material_ui: ^1.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  build_runner: ^2.17.1
+  drift_dev: ^2.35.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts: []
+
