@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import '../../../scann_dir/domain/scann_dir.dart';
+import 'package:reprenncre/features/scann_dir/domain/scann_dir.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
