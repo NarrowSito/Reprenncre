@@ -1,16 +1,22 @@
 import 'package:drift/drift.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:drift_flutter/drift_flutter.dart';
+// Constants for best practices
 import 'package:reprenncre/core/database/database_constants.dart';
+// Tables for its project & database
 import 'package:reprenncre/core/database/tables/songs.dart';
 import 'package:reprenncre/core/database/tables/albums.dart';
 import 'package:reprenncre/core/database/tables/artists.dart';
+import 'package:reprenncre/core/database/tables/playlists.dart';
+import 'package:reprenncre/core/database/tables/playlist_songs.dart';
 part 'database.g.dart';
 
 @DriftDatabase(tables: [
   Songs,
   Artists,
-  Albums
+  Albums,
+  Playlists,
+  PlaylistSongs
 ])
 class AppDatabase extends _$AppDatabase {
   AppDatabase([QueryExecutor? executor]) : super(executor ?? _openConnection());

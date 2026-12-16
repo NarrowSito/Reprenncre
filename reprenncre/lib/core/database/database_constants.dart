@@ -6,7 +6,7 @@ class DatabaseConstants {
   static const String tableArtists = "artists";
   static const String tablePlaybackStatics = "playback_statics";
   static const String tablePlaylists = "playlists";
-  static const String tablePlaylistsSongs = "playlists_songs";
+  static const String tablePlaylistSongs = "playlists_songs";
 }
 
 class TableConstantsSongs {
