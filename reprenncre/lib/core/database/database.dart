@@ -9,6 +9,7 @@ import 'package:reprenncre/core/database/tables/albums.dart';
 import 'package:reprenncre/core/database/tables/artists.dart';
 import 'package:reprenncre/core/database/tables/playlists.dart';
 import 'package:reprenncre/core/database/tables/playlist_songs.dart';
+import 'package:reprenncre/core/database/daos/songs_dao.dart';
 part 'database.g.dart';
 
 @DriftDatabase(tables: [
@@ -17,7 +18,11 @@ part 'database.g.dart';
   Albums,
   Playlists,
   PlaylistSongs
-])
+],
+  daos:[
+    SongsDao
+  ]
+)
 class AppDatabase extends _$AppDatabase {
   AppDatabase([QueryExecutor? executor]) : super(executor ?? _openConnection());
 
